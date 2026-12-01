@@ -9,9 +9,9 @@
 //     清理不按代做，按 URL 做（见 sweepCode），留最近两代。
 //   · ordinal-nav：导航页 index.html。它是「每次都要最新的那一页」，但必须与 ordinal-code 成套才给
 //     （见 navWithBundle）——不成套时宁可给缓存里那一份**完整能用**的旧页。
-const STATIC_CACHE = 'ordinal-static';
-const CODE_CACHE = 'ordinal-code';
-const NAV_CACHE = 'ordinal-nav';
+const STATIC_CACHE = 'ordinal-static-v2';
+const CODE_CACHE = 'ordinal-code-v2';
+const NAV_CACHE = 'ordinal-nav-v2';
 
 // ===== BUGS #3072 备份落盘通道：把文件放进这本账，用一条普通 http 地址交出去 =====
 // 旧路只有一条 blob: ＋ <a download>：Chromium 系正常；但 Via 这类直接骑在系统 WebView 上的壳，
